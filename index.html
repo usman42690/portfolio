@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Usman Khan | Software Development Intern</title>
+<meta name="claude:search" content="A one-page personal portfolio for a computer science student seeking a software development internship. Visitors read about skills, studies and work, and find contact links. Clean blue design with a C++ code panel.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#17123a;--muted:#565077;--hero:#4527d9;--on:#fff;--sun:#ffd23f;--sunink:#17123a;--card:#efecff;--term:#17123a;--code:#f2f0ff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#100c26;--ink:#f2f0ff;--muted:#b7b1dc;--hero:#35209f;--card:#1e1842;--term:#08061a}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#100c26;--ink:#f2f0ff;--muted:#b7b1dc;--hero:#35209f;--card:#1e1842;--term:#08061a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 "IBM Plex Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1;margin:0}
+.wrap{max-width:62rem;margin:auto;padding:3.5rem 1.25rem}
+header{background:var(--hero);color:var(--on)}
+header .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:2.5rem;align-items:center}
+h1{font-size:clamp(3.5rem,11vw,6.5rem);font-weight:800}
+h2{font-size:2rem;margin-bottom:1.25rem}
+.btn{display:inline-block;border:0;cursor:pointer;background:var(--sun);color:var(--sunink);font:600 1rem "IBM Plex Sans",sans-serif;padding:.75rem 1.25rem;border-radius:2rem;text-decoration:none;margin:0 .5rem .5rem 0}
+.term{background:var(--term);color:var(--code);border-radius:1rem;padding:1.25rem;font:.9rem/1.8 "IBM Plex Mono",monospace;box-shadow:.75rem .75rem 0 var(--sun)}
+#out{min-height:9rem;margin:1rem 0 0;white-space:pre-wrap}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem}
+.card{background:var(--card);border-radius:1rem;padding:1.5rem}
+.card h3{font-size:2.25rem;margin-bottom:.5rem}
+.card p,.muted{color:var(--muted);margin:0}
+footer{background:var(--card)}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div>
+<h1>Usman<br>Khan</h1>
+<p>Computer science student in Rawalpindi, looking for a software development internship.</p>
+<a class="btn" href="mailto:jadoon7168@gmail.com">Email me</a><a class="btn" href="https://pk.linkedin.com/in/usman-khan-896090426" target="_blank" rel="noopener">LinkedIn</a>
+</div>
+<div class="term"><button class="btn" id="run">Run usman.cpp</button><div id="out" aria-live="polite">Press Run to meet me.</div></div>
+</div></header>
+<main class="wrap">
+<h2>What I work with</h2>
+<div class="cards">
+<div class="card"><h3>C++</h3><p>Programming fundamentals and coursework.</p></div>
+<div class="card"><h3>HTML</h3><p>Building web pages.</p></div>
+<div class="card"><h3>OOP &amp; DSA</h3><p>Object-oriented programming, data structures and algorithms in my studies.</p></div>
+</div>
+<h2 style="margin-top:3.5rem">Where I am</h2>
+<p class="muted">Semester 5 of 8 in BS Computer Science. I want to learn how real software is built by working with a team.</p>
+</main>
+<footer><div class="wrap"><h2>Let’s talk</h2><a class="btn" href="mailto:jadoon7168@gmail.com">jadoon7168@gmail.com</a></div></footer>
+<script>
+const lines=["> Name: Usman Khan","> Degree: BS Computer Science","> Semester: 5 of 8","> Skills: C++, HTML","> Status: open to internships"];
+const b=document.getElementById('run'),o=document.getElementById('out');
+b.onclick=()=>{b.disabled=true;o.textContent='';let i=0;const t=setInterval(()=>{o.textContent+=lines[i++]+"\n";if(i===lines.length){clearInterval(t);b.disabled=false}},350)};
+</script>
+</body>
+</html>
